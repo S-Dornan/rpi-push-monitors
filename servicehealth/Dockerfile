@@ -24,7 +24,7 @@ RUN bats monitor.bats
 # ==========================================
 # We strictly pin to the mathematically verified Minimal base built in the pi-prod-base repo.
 # Hardware binaries (vcgencmd, curl) and SSL certs are pre-harvested in this layer.
-FROM ghcr.io/s-dornan/pi-prod-base@sha256:18f64174e7f88270ebeda1a281bc59fc10bea02835f0fb60f9297b08fa1c6ec2
+FROM ghcr.io/s-dornan/pi-prod-base@sha256:f613fc1751cad1be184ce7abeaca9a438c6d6c4521ce8c5b16deef7d02480bc1
 
 # Add the BusyBox tools (like sleep, grep, awk) for the monitor script
 ENV PATH="/usr/bin:/bin:/busybox"
