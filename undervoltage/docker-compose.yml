@@ -4,7 +4,7 @@
 # docker-compose.yml
 services:
   uptime-kuma-undervoltage:
-    image: ghcr.io/s-dornan/pi-push-monitor-base:latest-undervoltage@sha256:6c4eabc3f99aae7a4456146078e918b35be1263c0431a8ac6cf58dbdbd713384
+    image: ghcr.io/s-dornan/pi-push-monitor-base:latest-undervoltage@sha256:2cceacb6168aa5181da9084c6800dad7d599f26507e04c0b730b6ff9534af63a
     container_name: uptime-kuma-undervoltage
     restart: always
     devices:
