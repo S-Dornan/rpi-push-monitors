@@ -24,7 +24,7 @@ RUN bats monitor.bats
 # ==========================================
 # We strictly pin to the mathematically verified Distroless base built in the pi-prod-base repo.
 # Hardware binaries (vcgencmd, curl) and SSL certs are pre-harvested in this layer.
-FROM ghcr.io/s-dornan/pi-prod-base@sha256:f613fc1751cad1be184ce7abeaca9a438c6d6c4521ce8c5b16deef7d02480bc1
+FROM ghcr.io/s-dornan/pi-prod-base@sha256:1f945473ffbfc7ef98f050d14182f02fa44abc76edffe3a38f4909424b9eb262
 
 # Add the BusyBox tools (like sleep, grep, awk) for the monitor script
 ENV PATH="/usr/bin:/bin:/busybox"
