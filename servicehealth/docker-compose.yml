@@ -4,7 +4,7 @@
 # docker-compose.yml
 services:
   uptime-kuma-general:
-    image: ghcr.io/s-dornan/pi-push-monitor-base:latest@sha256:700e14f350ec071caea925d73d1487bc5284a94050ea6c9bd8aaf3c32e893012
+    image: ghcr.io/s-dornan/pi-push-monitor-base:latest@sha256:81609e54524b0edc718a51e277a6ed7c455ec44d2db6a6138b9713a276ba7ae9
     container_name: uptime-kuma-online
     restart: always
     devices:
